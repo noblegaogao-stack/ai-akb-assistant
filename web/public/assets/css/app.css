@@ -1,0 +1,18 @@
+:root {
+  --akb-bg: #f8f9fa;
+}
+
+body {
+  background: var(--akb-bg);
+}
+
+.akb-card {
+  max-width: 520px;
+  margin: 48px auto;
+}
+
+.akb-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+}
+
